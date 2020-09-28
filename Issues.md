@@ -1,0 +1,1 @@
+# These are the issues found or encountered while doing this project
